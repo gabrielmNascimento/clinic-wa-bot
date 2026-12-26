@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.db
+data/*.db-*
+secrets/*
+!secrets/README.md
+*.filter_items.tmp
+*.prefetch_data.tmp
+*.verify_token.tmp
+*.filter_items.tmp
+*.prefetch_data.tmp
+*.verify_token.tmp
+# Clinic and local database rules
+.env
+*.db
+*.sqlite
+*.sqlite3
+clinics/*.json
+!clinics/demo-clinic.json
