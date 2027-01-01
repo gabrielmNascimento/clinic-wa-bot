@@ -1,0 +1,46 @@
+{
+  "clinic_id": "demo-clinic-fln",
+  "display_name": "Clínica Exemplo Florianópolis",
+  "timezone": "America/Sao_Paulo",
+  "locale": "pt-BR",
+  "date_format": "DD/MM/YYYY",
+  "non_clinical_only": true,
+  "lgpd": {
+    "collect_medical_data": false,
+    "require_whatsapp_consent": true,
+    "minimal_fields": ["patient_name", "phone", "service", "appointment_at", "status", "consent_whatsapp"],
+    "retention_days": 90
+  },
+  "hours": {
+    "mon_fri": [
+      { "start": "08:00", "end": "12:00" },
+      { "start": "13:30", "end": "18:30" }
+    ],
+    "sat": [
+      { "start": "08:30", "end": "12:00" }
+    ],
+    "sun": []
+  },
+  "reminders": {
+    "enabled": true,
+    "windows_hours_before": [48, 24],
+    "no_show_recall_hours_after": 2,
+    "max_retries": 2
+  },
+  "escalation": {
+    "receptionist_phone": "+5548999990000",
+    "fallback_message": "Vou encaminhar sua mensagem para a nossa recepção. Em breve alguém da equipe responde por aqui."
+  },
+  "services": [
+    { "id": "consulta-odonto", "name": "Consulta odontológica", "duration_min": 45 },
+    { "id": "avaliacao-estetica", "name": "Avaliação estética", "duration_min": 30 },
+    { "id": "retorno", "name": "Retorno", "duration_min": 20 }
+  ],
+  "messages": {
+    "reminder_48h": "Olá, {patient_name}! Lembrete da sua {service} em {date} às {time} na {clinic_name}.\n\nResponda:\n1 - Confirmar\n2 - Remarcar",
+    "reminder_24h": "Olá, {patient_name}! Sua {service} é amanhã ({date}) às {time} na {clinic_name}.\n\nResponda:\n1 - Confirmar\n2 - Remarcar",
+    "confirmed": "Perfeito, {patient_name}! Seu horário de {date} às {time} está confirmado.",
+    "reschedule_link": "Sem problemas, {patient_name}. Escolha um novo horário por aqui ou aguarde nossa recepção confirmar: {reschedule_url}",
+    "no_show_recall": "Olá, {patient_name}! Sentimos sua falta no horário de {service} em {date} às {time}. Quer remarcar?\n\nResponda 2 para ver novos horários."
+  }
+}

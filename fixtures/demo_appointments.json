@@ -1,0 +1,32 @@
+[
+  {
+    "id": "apt-101",
+    "patient_name": "Ana",
+    "phone": "+5548999990101",
+    "service": "Consulta odontológica",
+    "date": "29/12/2026",
+    "time": "14:00",
+    "status": "pending_48h",
+    "consent_whatsapp": true
+  },
+  {
+    "id": "apt-102",
+    "patient_name": "Marcos",
+    "phone": "+5548999990102",
+    "service": "Avaliação estética",
+    "date": "28/12/2026",
+    "time": "10:30",
+    "status": "pending_24h",
+    "consent_whatsapp": true
+  },
+  {
+    "id": "apt-103",
+    "patient_name": "Sofia",
+    "phone": "+5548999990103",
+    "service": "Retorno",
+    "date": "27/12/2026",
+    "time": "09:00",
+    "status": "no_show_candidate",
+    "consent_whatsapp": true
+  }
+]

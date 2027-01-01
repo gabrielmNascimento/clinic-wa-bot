@@ -20,3 +20,4 @@ secrets/*
 *.sqlite3
 clinics/*.json
 !clinics/demo-clinic.json
+data/
